@@ -1,35 +1,32 @@
-### Daniel Arnaut · Lillehammer, Norway (CET)
+# Daniel Arnaut
 
-I architect AI-assisted systems that are **not allowed to be wrong quietly**.
+Independent systems, data pipeline & AI verification builder based in **Lillehammer, Norway (CET)**.
 
-AI drafts code across whichever stack fits the problem. I own the architecture, data routines, fail-closed invariants, multi-provider blind arenas (`Author != Reviewer` across Claude, Codex and Gemini), and deterministic verification gates.
+- **Portfolio & interactive demos:** [daniel-arnaut.pages.dev](https://daniel-arnaut.pages.dev)
+- **Live edge service (~24 active streamers):** [nexus.xaro.workers.dev](https://nexus.xaro.workers.dev)
+- **LinkedIn:** [linkedin.com/in/daniel-arnaut-036144455](https://www.linkedin.com/in/daniel-arnaut-036144455/)
+- **Work authorization & availability:** Authorised to work in Norway (on-site / hybrid) · Remote (EU / Global) · Available full-time weekdays on short notice.
 
-[Interactive Portfolio & Live Demos](https://daniel-arnaut.pages.dev) · [XARO Nexus Live](https://nexus.xaro.workers.dev) · [LinkedIn](https://www.linkedin.com/in/daniel-arnaut-036144455/)
+## How I Work With AI & Data Boundaries
 
----
+- **AI drafts; I own the architecture, invariants, failure modes, diffs, and verification gates.**
+- **Enterprise data boundary:** Proprietary code, credentials, and PII never leave approved boundaries. I am comfortable debugging, reviewing, and shipping in restricted or zero-LLM environments.
+- **Interview me on this code (no AI):** Pick any file or test in my public repositories on a technical call. I will explain the transaction boundary, inject a failure, and fix it live without AI tools.
 
-### Shipped Systems (Pain Solved -> User Outcome)
+## Verified Public Repositories (Green CI, Zero External Dependencies)
 
-| System | Pain Solved | Outcome & Proof |
-| :--- | :--- | :--- |
-| **Market Event Pipeline & Trading Rules Engine**<br>`Python · SQLite · Cloudflare Workers` | Noisy, edited feeds and silent single-LLM parsing errors corrupt downstream state and risk sizing. | 12 fail-closed stages: append-only SHA-256 SQLite ledger, dual-model comparator, exact `Decimal` risk-first sizing, Desktop + Telegram Mini App sync, 250+ test modules, mutation tests & 196 SHA-256 verified installs *(paper & sim data)*. |
-| **[XARO Nexus](https://nexus.xaro.workers.dev)**<br>`TypeScript · Workers · D1 · KV · DO` | Streamers juggle fragile multi-bot setups, hit Riot/Cloudflare rate limits, and restart OBS to change overlays. | **~24 active streamers** customize **~24 live OBS overlay looks** in a web studio with zero OBS restarts, auto scene/anti-snipe covers, and instant Twitch/Discord sync from one canonical edge root. |
-| **AoE2:DE Local OCR Tactical Overlay**<br>`Python · Windows 11 WinRT OCR` | Cloud coaching tools add latency, steal game focus, and risk leaking private overlays on stream. | Local ~16 ms RU+EN WinRT OCR build-order guidance with zero cloud calls, zero focus theft, and fail-closed `WDA_EXCLUDEFROMCAPTURE` protection. |
-| **Offline Language-Learning Dictionary**<br>`React Native · Expo · SQLite FTS5 · Kotlin` | Cloud dictionaries stall offline and break on rough phonetics, typos, or mixed scripts. | Sub-millisecond offline fuzzy lookup (**100% exact / 89.7% typo recall** on a 195-query eval) plus a native Kotlin Accessibility in-messenger translator. |
-| **Zero-CMS Bilingual Website & Editor**<br>`Cloudflare Workers · KV · Workers AI` | Small businesses wait on developers or break layouts just to update bilingual hours or notices. | Non-technical owners publish live NO/EN updates in seconds with AI translation, HMAC-SHA256 + CSRF auth, and 1-click 25-version immutable rollback. |
-| **XaroAutoClicker**<br>`Python · Win32 SendInput · CustomTkinter` | Runaway macros lock out the mouse, stall under UAC prompts, or break across keyboard layouts. | Hardware-scancode playback, visual `F8` click-route builder, 7-layer instant take-back-control stops (2 s `Esc`, corner failsafe, UAC/lock halt), and 220+ automated tests. |
+| Repository | Focus | Verification |
+| --- | --- | --- |
+| [**event-inbox-ledger**](https://github.com/XaroDXC/event-inbox-ledger) | Append-only WAL SQLite inbox (`BEGIN IMMEDIATE`), `idempotency_key` conflict preservation, exact `Decimal` sizing & SHA-256 release gate | [![CI](https://github.com/XaroDXC/event-inbox-ledger/actions/workflows/ci.yml/badge.svg)](https://github.com/XaroDXC/event-inbox-ledger/actions/workflows/ci.yml) · 14 tests · [ADR-001](https://github.com/XaroDXC/event-inbox-ledger/blob/main/docs/ADR-001.md) · [Fault Drill](https://github.com/XaroDXC/event-inbox-ledger/blob/main/docs/FAULT-DRILL-001.md) |
+| [**fail-closed-eval-kit**](https://github.com/XaroDXC/fail-closed-eval-kit) | Offline evaluation harness comparing single-model, dual-model agreement & plain-code invariants with SHA-256 holdout checks and correlated-error disclosure | [![CI](https://github.com/XaroDXC/fail-closed-eval-kit/actions/workflows/ci.yml/badge.svg)](https://github.com/XaroDXC/fail-closed-eval-kit/actions/workflows/ci.yml) · Exact holdout fractions |
+| [**rank-tracker**](https://github.com/XaroDXC/rank-tracker) | Canonical rank-state, peak-tier & session LP delta engine extracted from XARO Nexus | [![CI](https://github.com/XaroDXC/rank-tracker/actions/workflows/ci.yml/badge.svg)](https://github.com/XaroDXC/rank-tracker/actions/workflows/ci.yml) · 18 Node 24 tests |
 
----
+## Shipped Systems (Pain Solved -> Outcome)
 
-### Public Code Samples
-
-- **[event-inbox-ledger](https://github.com/XaroDXC/event-inbox-ledger)** (`Python 3.11+`, stdlib only, 7 unit tests): append-only SHA-256 SQLite inbox (`v1 -> v2` edit preservation), exact `Decimal` risk-first position sizing, and byte-exact SHA-256 release gate.
-- **[rank-tracker](https://github.com/XaroDXC/rank-tracker)** (`TypeScript`, Node 24, 18 unit tests): canonical rank-state, peak-tier and session LP delta engine extracted from XARO Nexus.
-
----
-
-### Working Stack
-
-`Python` · `TypeScript` · `SQL` · `SQLite (FTS5)` · `Cloudflare Workers (D1 / KV / DO / AI)` · `React Native` · `Kotlin` · `Git` · `Claude Code` · `Codex` · `Gemini`
-
-English (fluent) · Ukrainian & Russian (native) · Norwegian (daily working language) · Mandarin (learning) · Peak Challenger (League of Legends)
+| System | Pain Solved | Outcome |
+| --- | --- | --- |
+| **Multi-Stage Data & Paper-Sim Pipeline** *(private · walkthrough on call)* | Noisy feeds, silent message edits & unverified LLM extractions corrupt downstream state | Append-only SHA-256 SQLite lineage, dual-model agreement + plain-code invariants, paper-only simulation & sealed release manifests |
+| **XARO Nexus** *(live edge service)* | Streamers had to rebuild overlays & restart OBS every game while bots hit Riot rate limits | Live Cloudflare Workers / D1 / KV / Durable Objects platform serving ~24 active streamers (self-reported live telemetry) with zero-login overlays |
+| **Multi-Venue Restaurant Platform** *(Cloudflare Workers)* | Staff depended on a developer for every menu, holiday hour & translation update | Live visual editor & 25-version immutable rollback across 5 languages with dark/light storefronts |
+| **Offline Language Learning App** *(Android / Kotlin)* | Cloud study apps fail offline & choke on typoed multilingual lookups | Local SQLite FTS5 + trigram search across 29k+ entries & SRS scheduling with deterministic recall checks |
+| **Safety-First Windows Input Utility** *(C# / Win32)* | Runaway automation scripts lock out desktop control & cross privilege boundaries | Hardware-level failsafes: 2s `Esc` kill switch, corner abort, 100/s hard rate cap & automatic pause on UAC / lock screen |
