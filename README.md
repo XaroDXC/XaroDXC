@@ -17,7 +17,7 @@ I'm 20, self-taught, and based in **Lillehammer, Norway (CET)**. I genuinely lov
 ## How I Work With AI
 
 - **AI writes and patches the code; I decide what is allowed to ship.**
-- **Large-dataset & market mindset:** I bring messy multi-source data into one place, automate analysis into my own clear format, and keep AI honest with manual checks, tuning and tests. On markets, I think most headlines just narrate what already happened while price moves on human psychology, so my pipelines strip reactive noise early.
+- **Large-dataset & market mindset:** I work across 4 to 5 years of historical market data plus live feeds in one place, grounded in human psychology and going against the crowd (since most news just narrates what already happened), learning from past mistakes while steering AI with manual checks and tests.
 - **Security & data boundaries:** Company code, credentials and private data never leave approved tools or environments.
 - **Happy to walk through anything live:** Open any repo or project on a call and I'll gladly explain how the pieces connect, why each guard is there, and how I test and debug issues with my AI workflow.
 
@@ -33,8 +33,9 @@ I'm 20, self-taught, and based in **Lillehammer, Norway (CET)**. I genuinely lov
 
 | Project | Problem Solved | Result |
 | --- | --- | --- |
-| **Self-Learning Market Pipeline & Strategy Bots** *(private · ongoing)* | Noisy feeds, silent message edits & unverified AI reads corrupt downstream decisions | Brings multi-source feeds into one place, distils and sorts posts, scores ideas by probability, double-checks with two rival models + plain code, learns from outcomes, and keeps exact max-loss caps |
+| **Self-Learning Market Pipeline & Strategy Bots** *(private · ongoing)* | Noisy feeds, silent message edits & unverified AI reads corrupt downstream decisions | Works across 4 to 5 years of historical data plus live feeds around crowd psychology and going against the majority: distils posts, scores ideas by probability, double-checks with two rival models + plain code, learns from mistakes and enforces exact max-loss caps |
 | **XARO Nexus** *(live web platform)* | Streamers had to juggle bots, hit rate limits & restart OBS just to tweak overlays | Live edge platform serving ~24 active streamers with zero-login overlay editing and instant Twitch/Discord sync |
 | **Multi-Venue Restaurant Platform** *(edge web app)* | Owners waited on a developer for every menu, holiday hour & translation tweak | Visual inline editor, auto NO/EN translation & 1-click 25-version rollback with dark/light storefronts |
-| **Offline Language Dictionary** *(Android app)* | Cloud study apps stall offline and miss typos or rough phonetics | Instant on-device fuzzy lookup (100% exact / 89.7% typo recall on 195-query eval) + in-messenger translation |
-| **Safety-First Windows Automation Tool** *(desktop app)* | Runaway macros lock out mouse control or break across keyboard layouts | Hardware-scancode playback with visual F8 routes & 7-layer emergency stops (2s `Esc`, corner abort, UAC/lock pause, 220+ tests) |
+| **Offline Language Dictionary** *(Android app)* | Paid language apps optimize for keeping you hooked longer instead of teaching you optimally, and stall offline | Built around my own unique learning method: distraction-free offline fuzzy lookup (100% exact / 89.7% typo recall on 195-query eval) + in-messenger translation |
+| **XaroAutoClicker** *(Windows desktop app)* | Typical clickers break across keyboard layouts in games or distort camera turns when sped up | Windows auto clicker, key presser & game macro recorder with hardware-scancode input, visual F8 routes, pixel triggers & 220+ automated tests |
+| **AoE2:DE Live Learning Helper** *(Windows local OCR)* | Learning tight build orders in a live match is tough when cloud overlays lag or steal game focus | Local ~16 ms on-device OCR coaching overlay with build-order guidance, zero cloud calls & zero focus theft |
