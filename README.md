@@ -10,9 +10,9 @@ Independent full-stack, backend, edge & AI verification builder based in **Lille
 
 ## How I Work With AI & Data Boundaries
 
-- **AI drafts; I own the architecture, invariants, failure modes, diffs, and verification gates.**
-- **Enterprise data boundary:** Proprietary code, credentials, and PII never leave approved boundaries. I am comfortable debugging, reviewing, and shipping in restricted or zero-LLM environments.
-- **Interview me on this code (no AI):** Pick any file or test in my public repositories on a technical call. I will explain the transaction boundary, inject a failure, and fix it live without AI tools.
+- **AI writes and patches the code; I own the architecture, data flow, edge cases, and verification gates.**
+- **Data boundary:** Proprietary code, credentials, and PII never leave approved boundaries. I work strictly within whatever approved tools and security rules a team sets.
+- **Live walkthrough:** Open any project or repo on a call and I will happily walk through how the pieces fit together, why the guards are there, and how I test and debug issues with my AI-assisted workflow.
 
 ## Verified Public Repositories (Green CI, Zero External Dependencies)
 
@@ -26,7 +26,7 @@ Independent full-stack, backend, edge & AI verification builder based in **Lille
 
 | System | Pain Solved | Outcome |
 | --- | --- | --- |
-| **Multi-Stage Data & Paper-Sim Pipeline** *(private · walkthrough on call)* | Noisy feeds, silent message edits & unverified LLM extractions corrupt downstream state | Append-only SHA-256 SQLite lineage, dual-model agreement + plain-code invariants, paper-only simulation & sealed release manifests |
+| **Market Event Pipeline, Strategy Bots & Exchange Layer** *(private · walkthrough on call)* | Noisy feeds, silent message edits & unverified LLM extractions corrupt downstream state | Append-only SHA-256 lineage, dual-model checks + plain-code rules, exact Decimal risk sizing, isolated strategy bots & idempotent exchange adapter |
 | **XARO Nexus** *(live edge service)* | Streamers had to rebuild overlays & restart OBS every game while bots hit Riot rate limits | Live Cloudflare Workers / D1 / KV / Durable Objects platform serving ~24 active streamers (self-reported live telemetry) with zero-login overlays |
 | **Multi-Venue Restaurant Platform** *(Cloudflare Workers)* | Staff depended on a developer for every menu, holiday hour & translation update | Live visual editor & 25-version immutable rollback across 5 languages with dark/light storefronts |
 | **Offline Language Learning App** *(Android / Kotlin)* | Cloud study apps fail offline & choke on typoed multilingual lookups | Local SQLite FTS5 + trigram search across 29k+ entries & SRS scheduling with deterministic recall checks |
