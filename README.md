@@ -13,6 +13,7 @@ Independent full-stack, backend, edge & AI verification builder based in **Lille
 ## How I Work With AI & Data Boundaries
 
 - **AI writes and patches the code; I own the architecture, data flow, edge cases, and verification gates.**
+- **Large-dataset workflow & market thesis:** Unifies large multi-source datasets in one place, automating analysis into my own structured decision format while keeping AI on track via manual audits, tuning and tests. Core public market perspective: markets are heavily driven by human psychology, while most news merely narrates what already happened, so pipelines filter reactive noise before scoring ideas.
 - **Data boundary:** Proprietary code, credentials, and PII never leave approved boundaries. I work strictly within whatever approved tools and security rules a team sets.
 - **Live walkthrough:** Open any project or repo on a call and I will happily walk through how the pieces fit together, why the guards are there, and how I test and debug issues with my AI-assisted workflow.
 
