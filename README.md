@@ -5,6 +5,7 @@ Independent full-stack, backend, edge & AI verification builder based in **Lille
 - **Portfolio & interactive demos:** [daniel-arnaut.pages.dev](https://daniel-arnaut.pages.dev)
 - **Live edge service (~24 active streamers):** [nexus.xaro.workers.dev](https://nexus.xaro.workers.dev)
 - **LinkedIn:** [linkedin.com/in/daniel-arnaut-036144455](https://www.linkedin.com/in/daniel-arnaut-036144455/)
+- **AI & learning speed:** Fast learner working with AI since the earliest GPT versions, constantly picking up new domains, tools, and stacks by shipping working systems end to end.
 - **Stack & adaptability:** Python, TypeScript/JavaScript, SQL (SQLite WAL/FTS5, Cloudflare D1, Supabase/Postgres), Cloudflare Workers (KV, Durable Objects, Workers AI), Node.js, REST/WebSocket/Webhook APIs, React Native/Expo, Kotlin, Windows Win32/WinRT OCR, GitHub Actions CI. Stack-adaptable: picks up any team language or datastore quickly by owning contracts, invariants, and tests.
 - **Work authorization & availability:** Authorised to work in Norway (on-site / hybrid) · Remote (EU / Global) · Available full-time weekdays on short notice.
 
@@ -26,7 +27,7 @@ Independent full-stack, backend, edge & AI verification builder based in **Lille
 
 | System | Pain Solved | Outcome |
 | --- | --- | --- |
-| **Market Event Pipeline, Strategy Bots & Exchange Layer** *(private · walkthrough on call)* | Noisy feeds, silent message edits & unverified LLM extractions corrupt downstream state | Append-only SHA-256 lineage, dual-model checks + plain-code rules, exact Decimal risk sizing, isolated strategy bots & idempotent exchange adapter |
+| **Self-Learning Market Pipeline, Strategy Bots & Exchange Layer** *(private · walkthrough on call)* | Noisy feeds, silent message edits & unverified LLM extractions corrupt downstream state | Post distillation & sorting, metric-driven idea probability scoring, dual-model checks + plain-code invariants, self-learning weight recalibration, exact Decimal risk sizing, isolated strategy bots & idempotent exchange adapter |
 | **XARO Nexus** *(live edge service)* | Streamers had to rebuild overlays & restart OBS every game while bots hit Riot rate limits | Live Cloudflare Workers / D1 / KV / Durable Objects platform serving ~24 active streamers (self-reported live telemetry) with zero-login overlays |
 | **Multi-Venue Restaurant Platform** *(Cloudflare Workers)* | Staff depended on a developer for every menu, holiday hour & translation update | Live visual editor & 25-version immutable rollback across 5 languages with dark/light storefronts |
 | **Offline Language Learning App** *(Android / Kotlin)* | Cloud study apps fail offline & choke on typoed multilingual lookups | Local SQLite FTS5 + trigram search across 29k+ entries & SRS scheduling with deterministic recall checks |
