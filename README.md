@@ -1,36 +1,40 @@
-# Daniel Arnaut
+# Hi, I'm Daniel Arnaut
 
-Independent full-stack, backend, edge & AI verification builder based in **Lillehammer, Norway (CET)**.
+I'm 20, self-taught, and based in **Lillehammer, Norway (CET)**. I genuinely love learning how hard things work, breaking assumptions, and building tools that don't fail quietly.
 
 - **Portfolio & interactive demos:** [daniel-arnaut.pages.dev](https://daniel-arnaut.pages.dev)
-- **Live edge service (~24 active streamers):** [nexus.xaro.workers.dev](https://nexus.xaro.workers.dev)
+- **Live streaming platform (~24 active streamers):** [nexus.xaro.workers.dev](https://nexus.xaro.workers.dev)
 - **LinkedIn:** [linkedin.com/in/daniel-arnaut-036144455](https://www.linkedin.com/in/daniel-arnaut-036144455/)
-- **AI & learning roots:** Genuinely loves learning and hitting hard goals. Deeply into AI since the earliest GPT days (starting by stitching ~100-line generated chunks into working tools, then spending weeks hand-drawing chart examples to calibrate early vision models). Method: research a solid foundation -> disciplined practice -> invent original hybrid approaches. Energized by testing, breaking and building real systems.
-- **Hardware & early craft:** Built and repaired dozens of PCs alongside his dad since childhood; wrote small Python workflow, macro and chat/inventory utilities that spread organically across community game servers with 1,000+ players. Reached peak Challenger in League of Legends through reading human psychology, sustained situational focus (tracking where everything and everyone is in real time), fast decisions in critical moments, error-review loops and tested original styles.
-- **Stack & adaptability:** Python, TypeScript/JavaScript, SQL (SQLite WAL/FTS5, Cloudflare D1, Supabase/Postgres), Cloudflare Workers (KV, Durable Objects, Workers AI), Node.js, REST/WebSocket/Webhook APIs, React Native/Expo, Kotlin, Windows Win32/WinRT OCR, GitHub Actions CI. Stack-adaptable: picks up any team language or datastore quickly by owning contracts, invariants, and tests.
-- **Work authorization & availability:** Authorised to work in Norway (on-site / hybrid) · Remote (EU / Global) · Available full-time weekdays on short notice.
+- **Availability:** Authorised to work in Norway (on-site / hybrid) · Open to EU / Global remote · Available full-time weekdays on short notice.
 
-## How I Work With AI & Data Boundaries
+## A Bit About Me
 
-- **AI writes and patches the code; I own the architecture, data flow, edge cases, and verification gates.**
-- **Large-dataset workflow & market thesis:** Unifies large multi-source datasets in one place, automating analysis into my own structured decision format while keeping AI on track via manual audits, tuning and tests. Core public market perspective: markets are heavily driven by human psychology, while most news merely narrates what already happened, so pipelines filter reactive noise before scoring ideas.
-- **Data boundary:** Proprietary code, credentials, and PII never leave approved boundaries. I work strictly within whatever approved tools and security rules a team sets.
-- **Live walkthrough:** Open any project or repo on a call and I will happily walk through how the pieces fit together, why the guards are there, and how I test and debug issues with my AI-assisted workflow.
+- **How I got hooked:** I grew up building and fixing dozens of PCs with my dad, and later wrote small automation and chat utilities that spread organically across game servers with 1,000+ players.
+- **Early AI roots:** I fell into AI back in the earliest GPT days, stitching 100-line generated snippets into little tools just to see what worked. Later, when early vision models couldn't read market charts well, I spent weeks hand-drawing chart examples and testing them until their accuracy actually held up.
+- **How I learn & compete:** I start by building a solid base, test a lot, mix ideas into my own style, and stay disciplined. That's how I taught myself English in 4 years (while picking up Norwegian and learning Mandarin) and how I reached **Peak Challenger** in League of Legends through reading people, staying locked-in on everything happening at once, and making fast calls under pressure.
+- **Any stack, any tool:** I'm not tied to one language or database. AI handles the syntax while I own the architecture, data boundaries, edge cases, and tests, so I pick up whatever stack a team runs quickly.
 
-## Verified Public Repositories (Green CI, Zero External Dependencies)
+## How I Work With AI
 
-| Repository | Focus | Verification |
+- **AI writes and patches the code; I decide what is allowed to ship.**
+- **Large-dataset & market mindset:** I bring messy multi-source data into one place, automate analysis into my own clear format, and keep AI honest with manual checks, tuning and tests. On markets, I think most headlines just narrate what already happened while price moves on human psychology, so my pipelines strip reactive noise early.
+- **Security & data boundaries:** Company code, credentials and private data never leave approved tools or environments.
+- **Happy to walk through anything live:** Open any repo or project on a call and I'll gladly explain how the pieces connect, why each guard is there, and how I test and debug issues with my AI workflow.
+
+## Open-Source Proof Repos (Green CI, Zero External Dependencies)
+
+| Repository | What It Proves | Verification |
 | --- | --- | --- |
-| [**event-inbox-ledger**](https://github.com/XaroDXC/event-inbox-ledger) | Transactional append-only event inbox (`BEGIN IMMEDIATE`), `idempotency_key` conflict preservation, exact `Decimal` sizing & SHA-256 release gate | [![CI](https://github.com/XaroDXC/event-inbox-ledger/actions/workflows/ci.yml/badge.svg)](https://github.com/XaroDXC/event-inbox-ledger/actions/workflows/ci.yml) · 14 tests · [ADR-001](https://github.com/XaroDXC/event-inbox-ledger/blob/main/docs/ADR-001.md) · [Fault Drill](https://github.com/XaroDXC/event-inbox-ledger/blob/main/docs/FAULT-DRILL-001.md) |
-| [**fail-closed-eval-kit**](https://github.com/XaroDXC/fail-closed-eval-kit) | Offline evaluation harness comparing single-model, dual-model agreement & plain-code invariants with SHA-256 holdout checks and correlated-error disclosure | [![CI](https://github.com/XaroDXC/fail-closed-eval-kit/actions/workflows/ci.yml/badge.svg)](https://github.com/XaroDXC/fail-closed-eval-kit/actions/workflows/ci.yml) · Exact holdout fractions |
-| [**rank-tracker**](https://github.com/XaroDXC/rank-tracker) | Canonical rank-state, peak-tier & session LP delta engine extracted from XARO Nexus | [![CI](https://github.com/XaroDXC/rank-tracker/actions/workflows/ci.yml/badge.svg)](https://github.com/XaroDXC/rank-tracker/actions/workflows/ci.yml) · 18 Node 24 tests |
+| [**event-inbox-ledger**](https://github.com/XaroDXC/event-inbox-ledger) | Crash-safe append-only event inbox, idempotency conflict isolation, exact round-down risk math & SHA-256 release gate | [![CI](https://github.com/XaroDXC/event-inbox-ledger/actions/workflows/ci.yml/badge.svg)](https://github.com/XaroDXC/event-inbox-ledger/actions/workflows/ci.yml) · 14 tests · [ADR-001](https://github.com/XaroDXC/event-inbox-ledger/blob/main/docs/ADR-001.md) · [Fault Drill](https://github.com/XaroDXC/event-inbox-ledger/blob/main/docs/FAULT-DRILL-001.md) |
+| [**fail-closed-eval-kit**](https://github.com/XaroDXC/fail-closed-eval-kit) | Offline eval comparing single-model output, dual-model agreement & plain-code guards on locked holdouts (including shared-error disclosure) | [![CI](https://github.com/XaroDXC/fail-closed-eval-kit/actions/workflows/ci.yml/badge.svg)](https://github.com/XaroDXC/fail-closed-eval-kit/actions/workflows/ci.yml) · Exact holdout fractions |
+| [**rank-tracker**](https://github.com/XaroDXC/rank-tracker) | Canonical rank-state, peak-tier & session LP delta engine extracted from XARO Nexus | [![CI](https://github.com/XaroDXC/rank-tracker/actions/workflows/ci.yml/badge.svg)](https://github.com/XaroDXC/rank-tracker/actions/workflows/ci.yml) · 18 unit tests |
 
-## Shipped Systems (Pain Solved -> Outcome)
+## Things I've Built (Problem -> Result)
 
-| System | Pain Solved | Outcome |
+| Project | Problem Solved | Result |
 | --- | --- | --- |
-| **Self-Learning Market Pipeline, Strategy Bots & Exchange Layer** *(private · ongoing · walkthrough on call)* | Noisy feeds, silent message edits & unverified LLM extractions corrupt downstream state | Ongoing adaptive system begun in the pre-vision LLM era (manually drawn chart calibration): post distillation & sorting, metric-driven idea probability scoring, dual-model checks + plain-code invariants, self-learning weight recalibration, exact Decimal risk sizing, isolated strategy bots & idempotent exchange adapter |
-| **XARO Nexus** *(live edge service)* | Streamers had to rebuild overlays & restart OBS every game while bots hit Riot rate limits | Live Cloudflare Workers / D1 / KV / Durable Objects platform serving ~24 active streamers (self-reported live telemetry) with zero-login overlays |
-| **Multi-Venue Restaurant Platform** *(Cloudflare Workers)* | Staff depended on a developer for every menu, holiday hour & translation update | Live visual editor & 25-version immutable rollback across 5 languages with dark/light storefronts |
-| **Offline Language Learning App** *(Android / Kotlin)* | Cloud study apps fail offline & choke on typoed multilingual lookups | Local SQLite FTS5 + trigram search across 29k+ entries & SRS scheduling with deterministic recall checks |
-| **Safety-First Windows Input Utility** *(Python / Win32 SendInput)* | Runaway automation scripts lock out desktop control & cross privilege boundaries | Hardware-level failsafes: 2s `Esc` kill switch, corner abort, 100/s hard rate cap & automatic pause on UAC / lock screen (220+ tests) |
+| **Self-Learning Market Pipeline & Strategy Bots** *(private · ongoing)* | Noisy feeds, silent message edits & unverified AI reads corrupt downstream decisions | Brings multi-source feeds into one place, distils and sorts posts, scores ideas by probability, double-checks with two rival models + plain code, learns from outcomes, and keeps exact max-loss caps |
+| **XARO Nexus** *(live web platform)* | Streamers had to juggle bots, hit rate limits & restart OBS just to tweak overlays | Live edge platform serving ~24 active streamers with zero-login overlay editing and instant Twitch/Discord sync |
+| **Multi-Venue Restaurant Platform** *(edge web app)* | Owners waited on a developer for every menu, holiday hour & translation tweak | Visual inline editor, auto NO/EN translation & 1-click 25-version rollback with dark/light storefronts |
+| **Offline Language Dictionary** *(Android app)* | Cloud study apps stall offline and miss typos or rough phonetics | Instant on-device fuzzy lookup (100% exact / 89.7% typo recall on 195-query eval) + in-messenger translation |
+| **Safety-First Windows Automation Tool** *(desktop app)* | Runaway macros lock out mouse control or break across keyboard layouts | Hardware-scancode playback with visual F8 routes & 7-layer emergency stops (2s `Esc`, corner abort, UAC/lock pause, 220+ tests) |
