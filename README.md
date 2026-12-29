@@ -1,16 +1,14 @@
-![A sakura tree on a small island at night with my name in the water](assets/banner.jpg)
-
 # Hi, I'm Daniel
 
-I design software and build it with AI agents, mostly Claude Code and Codex. My part is how the system fits together, what it's allowed to do and how we'll know it works. I've been building with these models since the GPT-3 days, and I still like finding out what's possible.
+I decide what software should do, have AI agents write the code, and test that it works. Claude Code and Codex do the coding in my projects. I set the limits, choose how the parts fit together and check the result before I accept it. I know basic Python: I can read and explain almost all of the Python in my projects, and I've written small scripts myself.
 
 **[See it working at daniel-arnaut.pages.dev](https://daniel-arnaut.pages.dev)**
 
 ## What I'm building
 
-**A trading system.** It has collected around 390,000 messages so far, with their charts and voice notes, and turns them into trades, price levels and methods. Originals are never edited, so everything worked out from them can be rebuilt when a rule improves. Before a trade counts, two models from different companies read the post. Ideas are then replayed on history with fees, and more than 2,600 automated tests cover the code. Orders are being tested on the exchange's test network now. The code is private, but you can [see how it's built](https://daniel-arnaut.pages.dev/#path) and [try its risk rules](https://daniel-arnaut.pages.dev/#try).
+**A system that reads and checks trading ideas.** It turns posts, charts, voice notes and video about the market into facts, and replays the ideas on historical prices. A second model, from another company, reads each post without seeing the first answer. Orders run on an exchange's test network, with no real money. It has collected 429,000 messages and has more than 5,000 automated tests. In a drill, seven faults were put into a copy, and the monitoring caught all seven. The code is private, but you can [see how it works](https://daniel-arnaut.pages.dev/#main) and [try its risk rules](https://daniel-arnaut.pages.dev/#try).
 
-**[XARO Nexus](https://nexus.xaro.workers.dev).** A free toolkit for League of Legends streamers. One service talks to the game's API, and the rank card, overlays and chat bots all read its result. Around two dozen people have used it.
+**[XARO Nexus](https://nexus.xaro.workers.dev).** A free toolkit for League of Legends streamers. Around two dozen people have used it, and I help them set it up. At first every tool asked the game's API for itself and together they kept hitting the limit, so I changed the design: one service asks and the rest read its result.
 
 **[A restaurant site the owner can edit](https://daniel-arnaut.pages.dev/demos/restaurant/).** The owner edits text on the page in English or Norwegian and can bring back any earlier version. A working demo with an invented restaurant.
 
@@ -27,7 +25,7 @@ I design software and build it with AI agents, mostly Claude Code and Codex. My 
 
 ## Work with me
 
-I'd love to do this with a team. I'm looking for work with AI agents, automation, internal tools, testing or technical support. I live in Lillehammer, Norway, and I'm authorised to work here. Remote or hybrid suits me best, and I'm open to moving within Norway.
+I'm looking for a junior job in AI automation, internal tools, software testing or technical support, and I'd like to do it with a team. I live in Lillehammer, Norway, and I'm authorised to work here. On site, hybrid or remote, and I can move within Norway.
 
 I speak English, Norwegian, Ukrainian and Russian, and some Mandarin.
 
