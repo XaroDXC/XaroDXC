@@ -6,7 +6,7 @@ I decide what software should do, have AI agents write the code, and test that i
 
 ## What I'm building
 
-**A system that reads and checks trading ideas.** It turns posts, charts, voice notes and video about the market into facts, and replays the ideas on historical prices. A second model, from another company, reads each post without seeing the first answer. Orders run on an exchange's test network, with no real money. It has collected 429,000 messages and has more than 5,000 automated tests. In a drill, seven faults were put into a copy, and the monitoring caught all seven. In the first versions, parts that were built separately used the same files and broke each other, so I planned the whole and rebuilt it. The code is private, but you can [see how it works](https://daniel-arnaut.pages.dev/#main) and [try its risk rules](https://daniel-arnaut.pages.dev/#try).
+**A system that reads and checks trading ideas.** It turns posts, charts, voice notes and video about the market into facts, and replays the ideas on historical prices. A second model, from another company, reads each post without seeing the first answer. Orders have only been sent to an exchange's test network, with no real money. It has collected 429,000 messages and has more than 5,000 automated tests. In a drill, seven faults were put into a copy of its data, and the monitoring caught all seven. In the first versions, parts that were built separately used the same files and broke each other, so I planned the whole and rebuilt it. The code is private, but you can [see how it works](https://daniel-arnaut.pages.dev/#main) and [try its risk rules](https://daniel-arnaut.pages.dev/#try).
 
 **[XARO Nexus](https://nexus.xaro.workers.dev).** A free toolkit for League of Legends streamers. Around two dozen people have used it, and I help them set it up.
 
@@ -24,8 +24,7 @@ Claude is my main tool, with Codex and Gemini beside it. When new models come ou
 |---|---|
 | [market-psychology-risk-lab](https://github.com/XaroDXC/market-psychology-risk-lab) | Tests trading ideas with fees, reversed trades and random days |
 | [event-inbox-ledger](https://github.com/XaroDXC/event-inbox-ledger) | An append-only inbox that keeps every version of a message |
-| [fail-closed-eval-kit](https://github.com/XaroDXC/fail-closed-eval-kit) | Measures how many wrong AI answers get past different checks |
-| [rank-tracker](https://github.com/XaroDXC/rank-tracker) | The rank calculation behind XARO Nexus |
+| [rank-tracker](https://github.com/XaroDXC/rank-tracker) | The rank calculation from XARO Nexus as a small standalone version |
 
 ## Work with me
 
